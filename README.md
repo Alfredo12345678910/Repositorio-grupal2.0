@@ -1,0 +1,2 @@
+# Repositorio-grupal2.0
+CÓDIGO PARA MATRICES TRANSPUESTAS
